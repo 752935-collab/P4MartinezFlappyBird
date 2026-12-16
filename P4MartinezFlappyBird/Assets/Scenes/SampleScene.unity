@@ -1056,6 +1056,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5431ca7970e007e4291a33d0bc682991, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  gameOverText: {fileID: 12117159}
+  gameOver: 0
 --- !u!4 &1933162993
 Transform:
   m_ObjectHideFlags: 0
